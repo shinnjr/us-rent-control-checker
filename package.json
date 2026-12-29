@@ -1,0 +1,18 @@
+{
+  "name": "us-rent-control-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and JS helper checking US statutory rent-increase caps, notice windows, and exemptions across 420 global cities.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://shinnslist.com/rentcapmap",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shinnjr/us-rent-control-checker.git"
+  },
+  "keywords": ["rent-control", "rent-cap", "real-estate", "housing", "tenant", "cli", "mcp"],
+  "engines": { "node": ">=20.0.0" },
+  "main": "./src/index.mjs",
+  "exports": { ".": "./src/index.mjs" },
+  "bin": { "rent-cap": "./bin/rent-cap.mjs" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
